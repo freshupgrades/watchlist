@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  watchlist:
+    build: .
+    container_name: tv-watchlist
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    networks:
+      - watchlist-network
+
+networks:
+  watchlist-network:
+    driver: bridge
