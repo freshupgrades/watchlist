@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Show Watchlist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📺 TV Show Watchlist</h1>
+        
+        <div class="add-show-section">
+            <h2>Add New Show</h2>
+            <form id="addShowForm">
+                <input type="text" id="showTitle" placeholder="Show Title" required>
+                <input type="text" id="showGenre" placeholder="Genre">
+                <input type="number" id="showSeasons" placeholder="Seasons" min="1">
+                <select id="showStatus">
+                    <option value="watching">Watching</option>
+                    <option value="completed">Completed</option>
+                    <option value="plan-to-watch">Plan to Watch</option>
+                </select>
+                <button type="submit">Add Show</button>
+            </form>
+        </div>
+
+        <div class="filter-section">
+            <h2>Filter Shows</h2>
+            <select id="filterStatus">
+                <option value="all">All Shows</option>
+                <option value="watching">Watching</option>
+                <option value="completed">Completed</option>
+                <option value="plan-to-watch">Plan to Watch</option>
+            </select>
+        </div>
+
+        <div class="shows-section">
+            <h2>My Shows</h2>
+            <div id="showsList" class="shows-list"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
